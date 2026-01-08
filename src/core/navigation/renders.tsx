@@ -1,23 +1,41 @@
 import React from 'react';
-import { TouchableOpacity } from 'react-native';
-// import { HomeFillIcon, HomeIcon, ProfileFillIcon, ProfileIcon } from 'media';
+import { Text, TouchableOpacity, View } from 'react-native';
+import {
+  FightFillIcon,
+  FightIcon,
+  ListFillIcon,
+  ListIcon,
+  TrophyFillIcon,
+  TrophyIcon,
+  UserFillIcon,
+  UserIcon,
+} from 'media';
 import { TabNames } from 'navigation/constants';
+import { stackHeaderTitleStyle } from './styles';
 
-const RenderTabIcons = (name: TabNames, focused: boolean) => {
-  console.log(focused);
+const renderTabIcons = (name: TabNames, focused: boolean) => {
   switch (name) {
     case TabNames.HomeTab:
-      return null;
-    // return focused ? <HomeFillIcon /> : <HomeIcon />;
+      return focused ? <FightFillIcon /> : <FightIcon />;
     case TabNames.AccountTab:
-      return null;
-    // return focused ? <ProfileFillIcon /> : <ProfileIcon />;
+      return focused ? <ListFillIcon /> : <ListIcon />;
+    case TabNames.HistoryTab:
+      return focused ? <TrophyFillIcon /> : <TrophyIcon />;
+    case TabNames.LeaderboardTab:
+      return focused ? <UserFillIcon /> : <UserIcon />;
     default:
       return null;
   }
 };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const RenderTabButton = (props: any) => <TouchableOpacity {...props} />;
+const renderTitle = (props: any) => (
+  <View style={{ flex: 1, flexDirection: 'row' }}>
+    <Text style={stackHeaderTitleStyle}>{props.children}</Text>
+  </View>
+);
 
-export { RenderTabIcons, RenderTabButton };
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const renderTabButton = (props: any) => <TouchableOpacity {...props} />;
+
+export { renderTabIcons, renderTabButton, renderTitle };

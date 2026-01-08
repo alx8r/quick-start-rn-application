@@ -11,7 +11,6 @@ export type StackType = {
 
 const Stack = createNativeStackNavigator<StackType>();
 
-
 // TODO: This is not implemented yet, using HomeScreen as a placeholder
 const UnauthorizedStack: FC = () => (
   <Stack.Navigator initialRouteName={ScreenNames.SignInScreen}>

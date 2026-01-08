@@ -1,7 +1,8 @@
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React, { FC } from 'react';
 import { ScreenNames, ScreenTitles } from 'navigation/constants';
-import { stackHeaderTitleStyle } from 'navigation/styles';
+import { renderTitle } from 'navigation/renders';
+import { stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
 import { HomeScreen } from 'screens';
 
 export type StackType = {
@@ -17,8 +18,10 @@ const HomeStack: FC = () => (
       component={HomeScreen}
       options={() => ({
         title: ScreenTitles.HomeScreen,
-        headerTitleAlign: 'center',
+        headerStyle: tabBarHeaderStyle,
+        headerTitleAlign: 'left',
         headerTitleStyle: stackHeaderTitleStyle,
+        headerTitle: (props) => renderTitle(props),
       })}
     />
   </Stack.Navigator>

@@ -5,7 +5,9 @@ export const swipePuzzleBoardWidth = Math.round(
 );
 
 enum FontsEnum {
-  varelaRoundRegular = 'VarelaRound-Regular',
+  sfProDisplayBlack = 'SF-Pro-Display-Black',
+  sfProDisplayBold = 'SF-Pro-Display-Bold',
+  sfProDisplayRegular = 'SF-Pro-Display-Regular',
 }
 
 export enum SizesEnum {
@@ -19,18 +21,18 @@ export enum SizesEnum {
 }
 
 export enum ColorsEnum {
-  dark = '#191919',
+  dark = 'rgba(25, 27, 40, 1)',
+  darkSea = 'rgba(0, 31, 79, 1)',
   white = '#FFFFFF',
   lightGray = '#F2F2F2',
   gray = '#E7E7E7',
-  darkGray = '#999999',
+  darkGray = 'rgba(102, 108, 124, 1)',
   yellow = '#FBE8A6',
   orange = '#F4976C',
   darkOrange = '#E28B63',
   red = '#EC5656',
   green = '#7DEC56',
 }
-
 
 export type GradientType = {
   angle: number;

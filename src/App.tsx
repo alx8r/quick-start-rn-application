@@ -1,5 +1,5 @@
 import React, { JSX } from 'react';
-import Navigation from 'core/navigation';
+import Navigation from 'navigation';
 
 const App = (): JSX.Element => {
   return <Navigation />;

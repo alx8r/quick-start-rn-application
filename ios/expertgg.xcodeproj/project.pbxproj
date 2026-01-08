@@ -7,24 +7,68 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		024C601F3EFF406AAD1EFA39 /* SF-Pro-Display-Heavy.otf in Resources */ = {isa = PBXBuildFile; fileRef = F26952AE00974EFA9C9C6CE4 /* SF-Pro-Display-Heavy.otf */; };
+		031AC0CA0C9F464F9F22BF8D /* SF-Pro-Display-RegularItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = ABF115B30E474B64A6D6D20B /* SF-Pro-Display-RegularItalic.otf */; };
+		0851308CD96A45CEA2B16ABF /* SF-Pro-Display-BlackItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 886A9051D5234191A166C40A /* SF-Pro-Display-BlackItalic.otf */; };
 		0C80B921A6F3F58F76C31292 /* libPods-expertgg.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-expertgg.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		2CE53210EBFB49EF89EE4034 /* SF-Pro-Display-Ultralight.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3CC8D344DA6C478292F1E355 /* SF-Pro-Display-Ultralight.otf */; };
+		3492CD4E17F5413F91627F04 /* SF-Pro-Display-ThinItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3C0F9BD422A34C8ABD60877F /* SF-Pro-Display-ThinItalic.otf */; };
+		3A8C310811B140D5AA4C8D22 /* SF-Pro-Display-SemiboldItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = D32E607B881C448DA95B6F39 /* SF-Pro-Display-SemiboldItalic.otf */; };
+		48D90060C0954E8596D2A35D /* SF-Pro-Display-Light.otf in Resources */ = {isa = PBXBuildFile; fileRef = B96A0505D264449D982A2158 /* SF-Pro-Display-Light.otf */; };
+		56643C11CFAD4A109DDA8FB0 /* SF-Pro-Display-UltralightItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 694818C58F7A4A6F8E9A48AE /* SF-Pro-Display-UltralightItalic.otf */; };
+		6B49B4D6760B4DDEB53D14BA /* SF-Pro-Display-BoldItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = C46DD52A3B714BFC9D46C98D /* SF-Pro-Display-BoldItalic.otf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8F23590E13D14555ACE1C6BD /* SF-Pro-Display-Semibold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 01BB114CEC4048C3B2A64BE9 /* SF-Pro-Display-Semibold.otf */; };
 		94357A89A6447B964F8CBC67 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		9572CBCEC69140B0836AA6B3 /* SF-Pro-Display-Black.otf in Resources */ = {isa = PBXBuildFile; fileRef = A6DBED3AEB004503B2710F83 /* SF-Pro-Display-Black.otf */; };
+		AEAE682C35F44E9791994947 /* SF-Pro-Display-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3F953A36B1504A618DD42498 /* SF-Pro-Display-Medium.otf */; };
+		B1787632B8EF4CB2AE5C30EA /* SF-Pro-Display-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = EB26E9E34A654DC8BD83521C /* SF-Pro-Display-Bold.otf */; };
+		B88ED9AAAB784F5E8ECE5BEE /* SF-Pro-Display-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 7E7F4805D0BA475580640340 /* SF-Pro-Display-Regular.otf */; };
+		BFDA86C1C7AF4FBCB4BFD328 /* SF-Pro-Display-MediumItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 66AAB86D9068416298296B68 /* SF-Pro-Display-MediumItalic.otf */; };
+		D05D6A5F85034624920EC7BF /* SF-Pro-Display-Thin.otf in Resources */ = {isa = PBXBuildFile; fileRef = 9A960860334B4C65B35A48E0 /* SF-Pro-Display-Thin.otf */; };
+		D4DFAC3FA8CD4F63B4787D54 /* SF-Pro-Display-LightItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = 3F77F295B3A441A1A3AD0D40 /* SF-Pro-Display-LightItalic.otf */; };
+		E5F252DB2E714448AF51F631 /* SF-Pro-Display-HeavyItalic.otf in Resources */ = {isa = PBXBuildFile; fileRef = D613F3371F2E43A5BC13345B /* SF-Pro-Display-HeavyItalic.otf */; };
+		78361BFB75524A5DB1AF232E /* list.svg in Resources */ = {isa = PBXBuildFile; fileRef = 15CFB8FF59C24621A729ACF1 /* list.svg */; };
+		C35ED0BDE73A413BB3F77950 /* user.svg in Resources */ = {isa = PBXBuildFile; fileRef = 906DC0C34B6C48AAAF3EF835 /* user.svg */; };
+		E51D012C0E464CFB934353F8 /* trophy.svg in Resources */ = {isa = PBXBuildFile; fileRef = 73FB690BBC2D4D57BA870EB3 /* trophy.svg */; };
+		A9DC65FE3FBB43B6BD7840BB /* fight.svg in Resources */ = {isa = PBXBuildFile; fileRef = 8165C1EC10374817976A78E4 /* fight.svg */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		01BB114CEC4048C3B2A64BE9 /* SF-Pro-Display-Semibold.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Semibold.otf"; path = "../src/assets/fonts/SF-Pro-Display-Semibold.otf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* expertgg.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = expertgg.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = expertgg/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = expertgg/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = expertgg/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-expertgg.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-expertgg.debug.xcconfig"; path = "Target Support Files/Pods-expertgg/Pods-expertgg.debug.xcconfig"; sourceTree = "<group>"; };
+		3C0F9BD422A34C8ABD60877F /* SF-Pro-Display-ThinItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-ThinItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-ThinItalic.otf"; sourceTree = "<group>"; };
+		3CC8D344DA6C478292F1E355 /* SF-Pro-Display-Ultralight.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Ultralight.otf"; path = "../src/assets/fonts/SF-Pro-Display-Ultralight.otf"; sourceTree = "<group>"; };
+		3F77F295B3A441A1A3AD0D40 /* SF-Pro-Display-LightItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-LightItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-LightItalic.otf"; sourceTree = "<group>"; };
+		3F953A36B1504A618DD42498 /* SF-Pro-Display-Medium.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Medium.otf"; path = "../src/assets/fonts/SF-Pro-Display-Medium.otf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-expertgg.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-expertgg.release.xcconfig"; path = "Target Support Files/Pods-expertgg/Pods-expertgg.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-expertgg.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-expertgg.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		66AAB86D9068416298296B68 /* SF-Pro-Display-MediumItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-MediumItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-MediumItalic.otf"; sourceTree = "<group>"; };
+		694818C58F7A4A6F8E9A48AE /* SF-Pro-Display-UltralightItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-UltralightItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-UltralightItalic.otf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = expertgg/AppDelegate.swift; sourceTree = "<group>"; };
+		7E7F4805D0BA475580640340 /* SF-Pro-Display-Regular.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Regular.otf"; path = "../src/assets/fonts/SF-Pro-Display-Regular.otf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = expertgg/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		886A9051D5234191A166C40A /* SF-Pro-Display-BlackItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-BlackItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-BlackItalic.otf"; sourceTree = "<group>"; };
+		9A960860334B4C65B35A48E0 /* SF-Pro-Display-Thin.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Thin.otf"; path = "../src/assets/fonts/SF-Pro-Display-Thin.otf"; sourceTree = "<group>"; };
+		A6DBED3AEB004503B2710F83 /* SF-Pro-Display-Black.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Black.otf"; path = "../src/assets/fonts/SF-Pro-Display-Black.otf"; sourceTree = "<group>"; };
+		ABF115B30E474B64A6D6D20B /* SF-Pro-Display-RegularItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-RegularItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-RegularItalic.otf"; sourceTree = "<group>"; };
+		B96A0505D264449D982A2158 /* SF-Pro-Display-Light.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Light.otf"; path = "../src/assets/fonts/SF-Pro-Display-Light.otf"; sourceTree = "<group>"; };
+		C46DD52A3B714BFC9D46C98D /* SF-Pro-Display-BoldItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-BoldItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-BoldItalic.otf"; sourceTree = "<group>"; };
+		D32E607B881C448DA95B6F39 /* SF-Pro-Display-SemiboldItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-SemiboldItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-SemiboldItalic.otf"; sourceTree = "<group>"; };
+		D613F3371F2E43A5BC13345B /* SF-Pro-Display-HeavyItalic.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-HeavyItalic.otf"; path = "../src/assets/fonts/SF-Pro-Display-HeavyItalic.otf"; sourceTree = "<group>"; };
+		EB26E9E34A654DC8BD83521C /* SF-Pro-Display-Bold.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Bold.otf"; path = "../src/assets/fonts/SF-Pro-Display-Bold.otf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F26952AE00974EFA9C9C6CE4 /* SF-Pro-Display-Heavy.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "SF-Pro-Display-Heavy.otf"; path = "../src/assets/fonts/SF-Pro-Display-Heavy.otf"; sourceTree = "<group>"; };
+		15CFB8FF59C24621A729ACF1 /* list.svg */ = {isa = PBXFileReference; name = "list.svg"; path = "../src/assets/media/icons/list.svg"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		906DC0C34B6C48AAAF3EF835 /* user.svg */ = {isa = PBXFileReference; name = "user.svg"; path = "../src/assets/media/icons/user.svg"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		73FB690BBC2D4D57BA870EB3 /* trophy.svg */ = {isa = PBXFileReference; name = "trophy.svg"; path = "../src/assets/media/icons/trophy.svg"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		8165C1EC10374817976A78E4 /* fight.svg */ = {isa = PBXFileReference; name = "fight.svg"; path = "../src/assets/media/icons/fight.svg"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -60,6 +104,36 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		5C6FCF4202564FD182980BD3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9A960860334B4C65B35A48E0 /* SF-Pro-Display-Thin.otf */,
+				D32E607B881C448DA95B6F39 /* SF-Pro-Display-SemiboldItalic.otf */,
+				ABF115B30E474B64A6D6D20B /* SF-Pro-Display-RegularItalic.otf */,
+				B96A0505D264449D982A2158 /* SF-Pro-Display-Light.otf */,
+				7E7F4805D0BA475580640340 /* SF-Pro-Display-Regular.otf */,
+				EB26E9E34A654DC8BD83521C /* SF-Pro-Display-Bold.otf */,
+				3F953A36B1504A618DD42498 /* SF-Pro-Display-Medium.otf */,
+				F26952AE00974EFA9C9C6CE4 /* SF-Pro-Display-Heavy.otf */,
+				01BB114CEC4048C3B2A64BE9 /* SF-Pro-Display-Semibold.otf */,
+				66AAB86D9068416298296B68 /* SF-Pro-Display-MediumItalic.otf */,
+				D613F3371F2E43A5BC13345B /* SF-Pro-Display-HeavyItalic.otf */,
+				3CC8D344DA6C478292F1E355 /* SF-Pro-Display-Ultralight.otf */,
+				694818C58F7A4A6F8E9A48AE /* SF-Pro-Display-UltralightItalic.otf */,
+				3F77F295B3A441A1A3AD0D40 /* SF-Pro-Display-LightItalic.otf */,
+				886A9051D5234191A166C40A /* SF-Pro-Display-BlackItalic.otf */,
+				A6DBED3AEB004503B2710F83 /* SF-Pro-Display-Black.otf */,
+				3C0F9BD422A34C8ABD60877F /* SF-Pro-Display-ThinItalic.otf */,
+				C46DD52A3B714BFC9D46C98D /* SF-Pro-Display-BoldItalic.otf */,
+				15CFB8FF59C24621A729ACF1 /* list.svg */,
+				906DC0C34B6C48AAAF3EF835 /* user.svg */,
+				73FB690BBC2D4D57BA870EB3 /* trophy.svg */,
+				8165C1EC10374817976A78E4 /* fight.svg */,
+			);
+			name = Resources;
+			path = "";
+			sourceTree = "<group>";
+		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
 			isa = PBXGroup;
 			children = (
@@ -75,6 +149,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				5C6FCF4202564FD182980BD3 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -161,6 +236,28 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				94357A89A6447B964F8CBC67 /* PrivacyInfo.xcprivacy in Resources */,
+				D05D6A5F85034624920EC7BF /* SF-Pro-Display-Thin.otf in Resources */,
+				3A8C310811B140D5AA4C8D22 /* SF-Pro-Display-SemiboldItalic.otf in Resources */,
+				031AC0CA0C9F464F9F22BF8D /* SF-Pro-Display-RegularItalic.otf in Resources */,
+				48D90060C0954E8596D2A35D /* SF-Pro-Display-Light.otf in Resources */,
+				B88ED9AAAB784F5E8ECE5BEE /* SF-Pro-Display-Regular.otf in Resources */,
+				B1787632B8EF4CB2AE5C30EA /* SF-Pro-Display-Bold.otf in Resources */,
+				AEAE682C35F44E9791994947 /* SF-Pro-Display-Medium.otf in Resources */,
+				024C601F3EFF406AAD1EFA39 /* SF-Pro-Display-Heavy.otf in Resources */,
+				8F23590E13D14555ACE1C6BD /* SF-Pro-Display-Semibold.otf in Resources */,
+				BFDA86C1C7AF4FBCB4BFD328 /* SF-Pro-Display-MediumItalic.otf in Resources */,
+				E5F252DB2E714448AF51F631 /* SF-Pro-Display-HeavyItalic.otf in Resources */,
+				2CE53210EBFB49EF89EE4034 /* SF-Pro-Display-Ultralight.otf in Resources */,
+				56643C11CFAD4A109DDA8FB0 /* SF-Pro-Display-UltralightItalic.otf in Resources */,
+				D4DFAC3FA8CD4F63B4787D54 /* SF-Pro-Display-LightItalic.otf in Resources */,
+				0851308CD96A45CEA2B16ABF /* SF-Pro-Display-BlackItalic.otf in Resources */,
+				9572CBCEC69140B0836AA6B3 /* SF-Pro-Display-Black.otf in Resources */,
+				3492CD4E17F5413F91627F04 /* SF-Pro-Display-ThinItalic.otf in Resources */,
+				6B49B4D6760B4DDEB53D14BA /* SF-Pro-Display-BoldItalic.otf in Resources */,
+				78361BFB75524A5DB1AF232E /* list.svg in Resources */,
+				C35ED0BDE73A413BB3F77950 /* user.svg in Resources */,
+				E51D012C0E464CFB934353F8 /* trophy.svg in Resources */,
+				A9DC65FE3FBB43B6BD7840BB /* fight.svg in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -6,10 +6,33 @@ export const tabBarItemStyle: object = {
   alignItems: 'center',
 };
 
+export const tabBarHeaderStyle: object = {
+  backgroundColor: globalStyles.colors.dark,
+};
+
+export const tabBarStyle: object = {
+  backgroundColor: globalStyles.colors.dark,
+};
+
+export const tabBarLabelStyle: object = {
+  color: globalStyles.colors.darkGray,
+  fontSize: globalStyles.sizes.s,
+};
+
+export const tabBarLabelStyleFocused: object = {
+  color: globalStyles.colors.white,
+  fontSize: globalStyles.sizes.s,
+};
+
 export const stackHeaderTitleStyle: object = {
-  fontFamily: globalStyles.fonts.varelaRoundRegular,
+  fontSize: 34,
+  fontWeight: '700',
+  fontFamily: globalStyles.fonts.sfProDisplayBold,
+  color: globalStyles.colors.white,
 };
 
 export const tabHeaderTitleStyle: object = {
-  fontFamily: globalStyles.fonts.varelaRoundRegular,
+  fontSize: 34,
+  fontWeight: '700',
+  fontFamily: globalStyles.fonts.sfProDisplayBold,
 };
