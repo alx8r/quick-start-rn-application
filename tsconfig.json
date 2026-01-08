@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "*": ["src/*", "src/ui/*", "src/assets/*", "src/core/*"],
+      "src/*": ["src/*"],
+      "@env": ["types/env"],
+      "styles/*": ["src/assets/styles/*"],
+      "media/*": ["src/assets/media/*"],
+      "common/*": ["src/common/*"],
+      "localization/*": ["src/core/localization/*"],
+      "navigation/*": ["src/core/navigation/*"],
+      "api/*": ["src/core/api/*"],
+      "store/*": ["src/core/store/*"],
+      "components/*": ["src/ui/components/*"],
+      "composites/*": ["src/ui/composites/*"],
+      "modules/*": ["src/ui/modules/*"],
+      "screens/*": ["src/screens/*"]
+    }
+  },
+  "extends": "@react-native/typescript-config",
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["__tests__/**/*-test.ts", "**/node_modules", "**/Pods"]
+}
