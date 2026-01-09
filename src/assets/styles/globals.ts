@@ -26,7 +26,7 @@ export enum ColorsEnum {
   darkSea = 'rgba(0, 31, 79, 1)',
   white = '#FFFFFF',
   lightGray = '#F2F2F2',
-  gray = '#E7E7E7',
+  gray = 'rgba(149, 149, 149, 1)',
   darkGray = 'rgba(102, 108, 124, 1)',
   yellow = '#FBE8A6',
   orange = '#F4976C',

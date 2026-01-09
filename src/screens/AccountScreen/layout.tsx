@@ -1,12 +1,9 @@
 import React, { FC } from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
+import styles from './styles';
 
 const AccountLayout: FC = () => {
-  return (
-    <View>
-      <Text>Hollo</Text>
-    </View>
-  );
+  return <View style={styles.container} />;
 };
 
 export default AccountLayout;
