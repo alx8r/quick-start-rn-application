@@ -2,12 +2,12 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { NavigatorScreenParams } from '@react-navigation/native';
 import React, { FC } from 'react';
 
-import { TabNames } from 'navigation/constants';
+import { ScreenTitles, TabNames } from 'navigation/constants';
 import { renderTabButton, renderTabIcons } from 'navigation/renders';
 import {
   AccountStack,
-  HomeStack,
-  HomeStackType,
+  PlayStack,
+  PlayStackType,
   AccountStackType,
   HistoryStack,
   HistoryStackType,
@@ -15,8 +15,9 @@ import {
   LeaderboardStackType,
 } from 'navigation/stacks';
 import { tabBarHeaderStyle, tabBarItemStyle } from 'navigation/styles';
+import globalsStyles from 'styles/globals';
 export type TabType = {
-  HomeTab: NavigatorScreenParams<HomeStackType>;
+  PlayTab: NavigatorScreenParams<PlayStackType>;
   HistoryTab: NavigatorScreenParams<HistoryStackType>;
   LeaderboardTab: NavigatorScreenParams<LeaderboardStackType>;
   AccountTab: NavigatorScreenParams<AccountStackType>;
@@ -36,10 +37,42 @@ const AuthorizedTab: FC = () => (
       tabBarButton: (props) => renderTabButton(props),
     })}
   >
-    <Tab.Screen name={TabNames.HomeTab} component={HomeStack} />
-    <Tab.Screen name={TabNames.HistoryTab} component={HistoryStack} />
-    <Tab.Screen name={TabNames.LeaderboardTab} component={LeaderboardStack} />
-    <Tab.Screen name={TabNames.AccountTab} component={AccountStack} />
+    <Tab.Screen
+      name={TabNames.PlayTab}
+      component={PlayStack}
+      options={{
+        tabBarLabel: ScreenTitles.PlayScreen,
+        tabBarInactiveTintColor: globalsStyles.colors.darkGray,
+        tabBarActiveTintColor: globalsStyles.colors.white,
+      }}
+    />
+    <Tab.Screen
+      name={TabNames.HistoryTab}
+      component={HistoryStack}
+      options={{
+        tabBarLabel: ScreenTitles.HistoryScreen,
+        tabBarInactiveTintColor: globalsStyles.colors.darkGray,
+        tabBarActiveTintColor: globalsStyles.colors.white,
+      }}
+    />
+    <Tab.Screen
+      name={TabNames.LeaderboardTab}
+      component={LeaderboardStack}
+      options={{
+        tabBarLabel: ScreenTitles.LeaderboardScreen,
+        tabBarInactiveTintColor: globalsStyles.colors.darkGray,
+        tabBarActiveTintColor: globalsStyles.colors.white,
+      }}
+    />
+    <Tab.Screen
+      name={TabNames.AccountTab}
+      component={AccountStack}
+      options={{
+        tabBarLabel: ScreenTitles.AccountScreen,
+        tabBarInactiveTintColor: globalsStyles.colors.darkGray,
+        tabBarActiveTintColor: globalsStyles.colors.white,
+      }}
+    />
   </Tab.Navigator>
 );
 

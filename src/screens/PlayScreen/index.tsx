@@ -1,8 +1,8 @@
 import React from 'react';
 import HomeLayout from './layout';
 
-const HomeScreen: React.FC = () => {
+const PlayScreen: React.FC = () => {
   return <HomeLayout />;
 };
 
-export default HomeScreen;
+export default PlayScreen;

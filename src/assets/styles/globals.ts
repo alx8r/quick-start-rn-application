@@ -21,6 +21,7 @@ export enum SizesEnum {
 }
 
 export enum ColorsEnum {
+  black = 'rgba(9, 12, 21, 1)',
   dark = 'rgba(25, 27, 40, 1)',
   darkSea = 'rgba(0, 31, 79, 1)',
   white = '#FFFFFF',

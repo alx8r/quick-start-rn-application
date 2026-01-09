@@ -1,28 +1,28 @@
 import React from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
-import {
-  FightFillIcon,
-  FightIcon,
-  ListFillIcon,
-  ListIcon,
-  TrophyFillIcon,
-  TrophyIcon,
-  UserFillIcon,
-  UserIcon,
-} from 'media';
+import { FightIcon, ListIcon, TrophyIcon, UserIcon } from 'media';
 import { TabNames } from 'navigation/constants';
+import globalsStyles from 'styles/globals';
 import { stackHeaderTitleStyle } from './styles';
 
 const renderTabIcons = (name: TabNames, focused: boolean) => {
   switch (name) {
-    case TabNames.HomeTab:
-      return focused ? <FightFillIcon /> : <FightIcon />;
-    case TabNames.AccountTab:
-      return focused ? <ListFillIcon /> : <ListIcon />;
+    case TabNames.PlayTab:
+      return (
+        <FightIcon fill={focused ? globalsStyles.colors.white : globalsStyles.colors.darkGray} />
+      );
     case TabNames.HistoryTab:
-      return focused ? <TrophyFillIcon /> : <TrophyIcon />;
+      return (
+        <ListIcon fill={focused ? globalsStyles.colors.white : globalsStyles.colors.darkGray} />
+      );
     case TabNames.LeaderboardTab:
-      return focused ? <UserFillIcon /> : <UserIcon />;
+      return (
+        <TrophyIcon fill={focused ? globalsStyles.colors.white : globalsStyles.colors.darkGray} />
+      );
+    case TabNames.AccountTab:
+      return (
+        <UserIcon fill={focused ? globalsStyles.colors.white : globalsStyles.colors.darkGray} />
+      );
     default:
       return null;
   }

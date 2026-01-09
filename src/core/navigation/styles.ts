@@ -7,7 +7,7 @@ export const tabBarItemStyle: object = {
 };
 
 export const tabBarHeaderStyle: object = {
-  backgroundColor: globalStyles.colors.dark,
+  backgroundColor: globalStyles.colors.black,
 };
 
 export const tabBarStyle: object = {

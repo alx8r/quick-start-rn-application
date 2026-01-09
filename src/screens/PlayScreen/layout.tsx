@@ -2,7 +2,7 @@ import React, { FC } from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
 import styles from './styles';
 
-const HomeLayout: FC = () => {
+const PlayLayout: FC = () => {
   return (
     <View style={styles.container}>
       <TouchableOpacity onPress={() => {}}>
@@ -14,4 +14,4 @@ const HomeLayout: FC = () => {
   );
 };
 
-export default HomeLayout;
+export default PlayLayout;

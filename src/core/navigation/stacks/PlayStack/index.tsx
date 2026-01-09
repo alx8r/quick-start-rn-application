@@ -3,21 +3,21 @@ import React, { FC } from 'react';
 import { ScreenNames, ScreenTitles } from 'navigation/constants';
 import { renderTitle } from 'navigation/renders';
 import { stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
-import { HomeScreen } from 'screens';
+import { PlayScreen } from 'screens';
 
 export type StackType = {
-  HomeScreen: undefined;
+  PlayScreen: undefined;
 };
 
 const Stack = createNativeStackNavigator<StackType>();
 
 const HomeStack: FC = () => (
-  <Stack.Navigator initialRouteName={ScreenNames.HomeScreen}>
+  <Stack.Navigator initialRouteName={ScreenNames.PlayScreen}>
     <Stack.Screen
-      name={ScreenNames.HomeScreen}
-      component={HomeScreen}
+      name={ScreenNames.PlayScreen}
+      component={PlayScreen}
       options={() => ({
-        title: ScreenTitles.HomeScreen,
+        title: ScreenTitles.PlayScreen,
         headerStyle: tabBarHeaderStyle,
         headerTitleAlign: 'left',
         headerTitleStyle: stackHeaderTitleStyle,

@@ -1,5 +1,5 @@
 export enum TabNames {
-  HomeTab = 'HomeTab',
+  PlayTab = 'PlayTab',
   AccountTab = 'AccountTab',
   HistoryTab = 'HistoryTab',
   LeaderboardTab = 'LeaderboardTab',
@@ -10,14 +10,14 @@ export enum ScreenNames {
   SignUpScreen = 'SignUpScreen',
   ForgotPasswordScreen = 'ForgotPasswordScreen',
 
-  HomeScreen = 'HomeScreen',
+  PlayScreen = 'PlayScreen',
   AccountScreen = 'AccountScreen',
   HistoryScreen = 'HistoryScreen',
   LeaderboardScreen = 'LeaderboardScreen',
 }
 
 export enum ScreenTitles {
-  HomeScreen = 'Home',
+  PlayScreen = 'Play',
   AccountScreen = 'Account',
   HistoryScreen = 'History',
   LeaderboardScreen = 'Leaderboard',

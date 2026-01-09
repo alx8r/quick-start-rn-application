@@ -1,6 +1,6 @@
 import AccountScreen from './AccountScreen';
 import HistoryScreen from './HistoryScreen';
-import HomeScreen from './HomeScreen';
 import LeaderboardScreen from './LeaderboardScreen';
+import PlayScreen from './PlayScreen';
 
-export { HomeScreen, AccountScreen, LeaderboardScreen, HistoryScreen };
+export { PlayScreen, AccountScreen, LeaderboardScreen, HistoryScreen };

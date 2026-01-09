@@ -3,7 +3,7 @@ import { CompositeScreenProps } from '@react-navigation/native';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { TabNames } from 'navigation/constants';
 import {
-  HomeStackType,
+  PlayStackType,
   AccountStackType,
   UnauthorizedStackType,
   LeaderboardStackType,
@@ -15,12 +15,12 @@ export type UnauthorizedNativeStackType = NativeStackScreenProps<UnauthorizedSta
 export type UnauthorizedNavigationType = UnauthorizedNativeStackType['navigation'];
 export type UnauthorizedRouteType = UnauthorizedNativeStackType['route'];
 
-export type HomeTabType = CompositeScreenProps<
-  BottomTabScreenProps<AuthorizedTabType, TabNames.HomeTab>,
-  NativeStackScreenProps<HomeStackType>
+export type PlayTabType = CompositeScreenProps<
+  BottomTabScreenProps<AuthorizedTabType, TabNames.PlayTab>,
+  NativeStackScreenProps<PlayStackType>
 >;
-export type HomeTabNavigationType = HomeTabType['navigation'];
-export type HomeTabRouteType = HomeTabType['route'];
+export type PlayTabNavigationType = PlayTabType['navigation'];
+export type PlayTabRouteType = PlayTabType['route'];
 
 export type AccountTabType = CompositeScreenProps<
   BottomTabScreenProps<AuthorizedTabType, TabNames.AccountTab>,
