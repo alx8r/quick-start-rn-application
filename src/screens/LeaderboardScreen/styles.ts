@@ -6,6 +6,12 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: globalsStyles.colors.black,
   },
+  innerContainer: {
+    marginHorizontal: 16,
+  },
+  leaderboardTableContainer: {
+    marginTop: 29,
+  },
 });
 
 export default styles;
