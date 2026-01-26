@@ -28,6 +28,7 @@ export enum ColorsEnum {
   gray = 'rgba(149, 149, 149, 1)',
   darkGray = 'rgba(102, 108, 124, 1)',
   blue = 'rgba(1, 102, 254, 1)',
+  red = 'rgba(255, 0, 0, 1)',
 }
 
 export enum ButtonTypeEnum {
@@ -41,10 +42,15 @@ export type GradientType = {
   colors: string[];
 };
 
+export type GradientsType = {
+  main: GradientType;
+};
+
 export type GlobalStylesType = {
   fonts: typeof FontsEnum;
   sizes: typeof SizesEnum;
   colors: typeof ColorsEnum;
+  gradients: GradientsType;
   defaultOpacity: number;
   defaultLineHeight: number;
 };
@@ -53,6 +59,13 @@ const globalsStyles: GlobalStylesType = {
   fonts: FontsEnum,
   sizes: SizesEnum,
   colors: ColorsEnum,
+  gradients: {
+    main: {
+      angle: 360,
+      location: [0, 1],
+      colors: [ColorsEnum.black, ColorsEnum.darkSea],
+    },
+  },
   defaultOpacity: 0.6,
   defaultLineHeight: 14.4,
 };

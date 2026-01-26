@@ -1,8 +1,8 @@
 import React from 'react';
-import HomeLayout from './layout';
+import PlayLayout from './layout';
 
 const PlayScreen: React.FC = () => {
-  return <HomeLayout />;
+  return <PlayLayout />;
 };
 
 export default PlayScreen;

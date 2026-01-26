@@ -1,5 +1,4 @@
 import { StyleSheet } from 'react-native';
-// import globalsStyles from 'styles/globals';
 
 const styles = StyleSheet.create({
   container: {

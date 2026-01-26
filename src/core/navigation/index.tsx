@@ -21,7 +21,7 @@ const Navigation: FC = () => {
 
   return (
     <NavigationContainer>
-      {!user ? <AuthorizedTab /> : <UnauthorizedStack />}
+      {user ? <AuthorizedTab /> : <UnauthorizedStack />}
       {/* <ErrorPopUp
         visible={alert.visible}
         message={alert.message}
