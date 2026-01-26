@@ -1,3 +1,4 @@
+import Button from './Button';
 import ContentNoFound from './ContentNoFound';
 
-export { ContentNoFound };
+export { ContentNoFound, Button };
