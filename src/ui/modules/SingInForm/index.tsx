@@ -1,5 +1,7 @@
 import { Formik } from 'formik';
+import { TFunction } from 'i18next';
 import React, { FC } from 'react';
+import { useTranslation } from 'react-i18next';
 import { View } from 'react-native';
 import { SignInFormType } from 'common/form-types';
 import { Button, EmailInput, PasswordInput } from 'components';
@@ -10,13 +12,24 @@ import styles from './styles';
 interface IProps {
   isLoading: boolean;
   initialValues: SignInFormType;
-  validationSchema: () => void;
+  validationSchema: (t: TFunction<'translation', undefined>) => void;
   onSubmit: (values: SignInFormType) => void;
 }
 
-const SignInForm: FC<IProps> = ({ initialValues, validationSchema, onSubmit }: IProps) => {
+const SignInForm: FC<IProps> = ({
+  isLoading,
+  initialValues,
+  validationSchema,
+  onSubmit,
+}: IProps) => {
+  const { t } = useTranslation();
+
   return (
-    <Formik validationSchema={validationSchema} initialValues={initialValues} onSubmit={onSubmit}>
+    <Formik
+      validationSchema={() => validationSchema(t)}
+      initialValues={initialValues}
+      onSubmit={onSubmit}
+    >
       {({ values, errors, touched, isValid, handleChange, handleSubmit, handleBlur }) => (
         <>
           <View style={styles.logoContainer}>
@@ -24,7 +37,7 @@ const SignInForm: FC<IProps> = ({ initialValues, validationSchema, onSubmit }: I
           </View>
           <View style={styles.inputContainer}>
             <EmailInput
-              placeholder="Email"
+              placeholder={t('inputs.email')}
               value={values.email}
               error={errors.email}
               touched={touched.email}
@@ -34,7 +47,7 @@ const SignInForm: FC<IProps> = ({ initialValues, validationSchema, onSubmit }: I
           </View>
           <View style={styles.inputContainer}>
             <PasswordInput
-              placeholder="Password"
+              placeholder={t('inputs.password')}
               error={errors.password}
               value={values.password}
               touched={touched.password}
@@ -44,9 +57,9 @@ const SignInForm: FC<IProps> = ({ initialValues, validationSchema, onSubmit }: I
           </View>
           <View style={styles.buttonContainer}>
             <Button
-              onPress={handleSubmit}
-              disabled={!isValid}
-              text="Log in"
+              onPress={() => handleSubmit()}
+              disabled={!isValid || isLoading}
+              text={t('buttons.login')}
               type={ButtonTypeEnum.filled}
             />
           </View>

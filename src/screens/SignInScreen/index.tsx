@@ -1,57 +1,53 @@
 import React from 'react';
 import { SignInFormType } from 'common/form-types';
 import { signInValiadtionSchema } from 'common/schemas';
+import { useAppSelector, useAppDispatch } from 'store';
+import { errorHandler } from 'store/common/error';
+import { globalSlice } from 'store/global';
+import { UpdateUserGlobalStateDto } from 'store/global/dtos';
 import SignInLayout from './layout';
+import { SignInRequestDto } from './store/dtos';
+import { signInService } from './store/services';
 
 const SignInScreen: React.FC = () => {
+  const dispatch = useAppDispatch();
+  const { updateUserGlobalState } = globalSlice.actions;
+
+  const { isLoading } = useAppSelector((state) => state.signInReducer);
+
+  const [signIn] = signInService.useSignInMutation();
+
   const signInFormInitValues: SignInFormType = {
     email: '',
     password: '',
   };
 
   const signInFormOnSubmit = async (values: SignInFormType): Promise<void> => {
-    console.log(values);
-    // const body = new SignInRequestDto(values.email, values.password);
+    const body = new SignInRequestDto(values.email, values.password);
 
-    // const { data, error } = await signIn(body);
+    const { data, error } = await signIn(body);
 
-    // if (data) {
-    //   const userGlobalStateData = new UpdateUserGlobalStateDto(
-    //     data.id,
-    //     data.email,
-    //     data.accessToken,
-    //     data.refreshToken,
-    //   );
+    if (data) {
+      const userGlobalStateData = new UpdateUserGlobalStateDto(
+        data.id,
+        data.email,
+        data.accessToken,
+        data.refreshToken,
+      );
 
-    //   dispatch(updateUserGlobalState(userGlobalStateData.toSerializable()));
-    // }
+      dispatch(updateUserGlobalState(userGlobalStateData.toSerializable()));
+    }
 
-    // if (error) {
-    //   const validError = errorHandler(error);
+    if (error) {
+      const validError = errorHandler(error);
 
-    //   const globalAlertStateData = new SetupAlertGlobalStateDto(true, validError.message.message);
-
-    //   dispatch(setupAlertGlobalState(globalAlertStateData.toSerializable()));
-    // }
+      console.error(validError);
+    }
   };
-
-  // useEffect(() => {
-  //   const showSubscription = Keyboard.addListener('keyboardDidShow', () => {
-  //     setKeyboardVisible(true);
-  //   });
-
-  //   const hideSubscription = Keyboard.addListener('keyboardDidHide', () => {
-  //     setKeyboardVisible(false);
-  //   });
-
-  //   return () => {
-  //     showSubscription.remove();
-  //     hideSubscription.remove();
-  //   };
-  // }, []);
 
   return (
     <SignInLayout
+      isLoading={isLoading}
       signInFormInitValues={signInFormInitValues}
       signInFormValidationSchema={signInValiadtionSchema}
       signInFormOnSubmit={signInFormOnSubmit}

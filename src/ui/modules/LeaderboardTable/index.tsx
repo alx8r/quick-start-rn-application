@@ -11,7 +11,7 @@ interface IProps {
 const LeaderboardTable: FC<IProps> = ({ items }: IProps) => (
   <View style={styles.container}>
     {items.map((item: LeaderboardType) => (
-      <LeaderboardCard item={item} />
+      <LeaderboardCard key={item.position} item={item} />
     ))}
   </View>
 );

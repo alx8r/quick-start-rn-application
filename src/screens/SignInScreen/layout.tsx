@@ -1,3 +1,4 @@
+import { TFunction } from 'i18next';
 import React, { FC } from 'react';
 import { View } from 'react-native';
 import LinearGradient from 'react-native-linear-gradient';
@@ -7,12 +8,14 @@ import globalsStyles from 'styles/globals';
 import styles from './styles';
 
 interface IProps {
+  isLoading: boolean;
   signInFormInitValues: SignInFormType;
-  signInFormValidationSchema: () => void;
+  signInFormValidationSchema: (t: TFunction<'translation', undefined>) => void;
   signInFormOnSubmit: (values: SignInFormType) => void;
 }
 
 const SignInLayout: FC<IProps> = ({
+  isLoading,
   signInFormInitValues,
   signInFormValidationSchema,
   signInFormOnSubmit,
@@ -27,7 +30,7 @@ const SignInLayout: FC<IProps> = ({
     >
       <View style={styles.innerContainer}>
         <SignInForm
-          isLoading={false}
+          isLoading={isLoading}
           initialValues={signInFormInitValues}
           validationSchema={signInFormValidationSchema}
           onSubmit={signInFormOnSubmit}
