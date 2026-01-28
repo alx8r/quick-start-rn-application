@@ -3,6 +3,7 @@ import { FetchBaseQueryError } from '@reduxjs/toolkit/query/react';
 import { ApiErrorType } from './types';
 
 export const errorHandler = (error: FetchBaseQueryError | SerializedError): ApiErrorType => {
+  console.log('errorHandler called with error:', error);
   if ('data' in error) {
     return error.data as unknown as ApiErrorType;
   } else {
@@ -10,7 +11,7 @@ export const errorHandler = (error: FetchBaseQueryError | SerializedError): ApiE
 
     return {
       message: {
-        error: validError.message || 'unknown',
+        error: error || 'unknown',
         message: validError.message || 'unknown',
         statusCode: 400,
       },

@@ -1,6 +1,6 @@
 export type ApiErrorType = {
   message: {
-    error: string;
+    error: string | object;
     message: string;
     statusCode: number;
   };

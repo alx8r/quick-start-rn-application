@@ -8,7 +8,7 @@
     "npm": "do_not_use_npm"
   },
   "scripts": {
-    "start": "react-native start",
+    "start": "react-native start -- --reset-cache",
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint --fix .",
