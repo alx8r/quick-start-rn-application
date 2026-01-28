@@ -15,7 +15,8 @@
       "components/*": ["src/ui/components/*"],
       "composites/*": ["src/ui/composites/*"],
       "modules/*": ["src/ui/modules/*"],
-      "screens/*": ["src/screens/*"]
+      "screens/*": ["src/screens/*"],
+      "types": ["jest"]
     }
   },
   "extends": "@react-native/typescript-config",
