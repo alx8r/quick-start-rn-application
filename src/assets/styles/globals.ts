@@ -40,6 +40,8 @@ export type GradientType = {
   angle: number;
   location: number[];
   colors: string[];
+  start: { x: number; y: number };
+  end: { x: number; y: number };
 };
 
 export type GradientsType = {
@@ -64,6 +66,8 @@ const globalsStyles: GlobalStylesType = {
       angle: 360,
       location: [0, 1],
       colors: [ColorsEnum.black, ColorsEnum.darkSea],
+      start: { x: 0, y: 0 },
+      end: { x: 1, y: 1 },
     },
   },
   defaultOpacity: 0.6,

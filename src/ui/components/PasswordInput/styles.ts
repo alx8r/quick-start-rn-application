@@ -15,6 +15,7 @@ const styles = StyleSheet.create({
     color: globalStyles.colors.red,
     fontSize: globalStyles.sizes.m,
     fontFamily: globalStyles.fonts.sfProDisplayRegular,
+    zIndex: 1,
   },
   inputContainer: {
     height: 50,

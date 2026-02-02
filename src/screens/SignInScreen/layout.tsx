@@ -22,11 +22,12 @@ const SignInLayout: FC<IProps> = ({
 }: IProps) => {
   return (
     <LinearGradient
-      useAngle
+      useAngle={true}
       style={styles.container}
       colors={globalsStyles.gradients.main.colors}
       angle={globalsStyles.gradients.main.angle}
-      locations={globalsStyles.gradients.main.location}
+      start={globalsStyles.gradients.main.start}
+      end={globalsStyles.gradients.main.end}
     >
       <View style={styles.innerContainer}>
         <SignInForm

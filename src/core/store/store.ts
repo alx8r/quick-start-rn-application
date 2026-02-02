@@ -10,6 +10,8 @@ import {
   REGISTER,
   REHYDRATE,
 } from 'redux-persist';
+import leaderboardReducer from 'screens/LeaderboardScreen/store';
+import { leaderboardService } from 'screens/LeaderboardScreen/store/services';
 import signInReducer from 'screens/SignInScreen/store';
 import { signInService } from 'screens/SignInScreen/store/services';
 import globalReducer from 'store/global';
@@ -24,10 +26,12 @@ const persistConfig = {
 const reducers = {
   globalReducer,
   signInReducer,
+  leaderboardReducer,
 };
 
 const services = {
   [signInService.reducerPath]: signInService.reducer,
+  [leaderboardService.reducerPath]: leaderboardService.reducer,
 };
 
 export const rootReducer = combineReducers({
@@ -45,7 +49,9 @@ export const setupStore = () =>
         serializableCheck: {
           ignoredActions: [FLUSH, REHYDRATE, PAUSE, PERSIST, PURGE, REGISTER],
         },
-      }).concat(signInService.middleware),
+      })
+        .concat(signInService.middleware)
+        .concat(leaderboardService.middleware),
   });
 
 export const setupPersistor = (store: Store) => persistStore(store);

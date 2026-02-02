@@ -1,10 +1,10 @@
 import React, { FC } from 'react';
 import { Image, Text, View } from 'react-native';
-import { LeaderboardType } from 'common/types';
+import { LeaderboardItemType } from 'common/types';
 import styles from './styles';
 
 interface IProps {
-  item: LeaderboardType;
+  item: LeaderboardItemType;
 }
 
 const LeaderboardCard: FC<IProps> = ({ item }: IProps) => (
@@ -14,14 +14,11 @@ const LeaderboardCard: FC<IProps> = ({ item }: IProps) => (
         <Text style={styles.regularText}>{item.position}</Text>
       </View>
 
-      <Image
-        style={styles.avatar}
-        source={{
-          uri: item.avatarUri,
-        }}
-      />
+      <Image style={styles.avatar} source={{ uri: item.image }} />
       <View style={styles.usernameContainer}>
-        <Text style={styles.blackText}>{item.username}</Text>
+        <Text style={styles.blackText}>
+          {item.firstName} {item.lastName}
+        </Text>
       </View>
     </View>
     <View>

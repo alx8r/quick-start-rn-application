@@ -1,6 +1,1 @@
-export type LeaderboardType = {
-  position: number;
-  username: string;
-  avatarUri: string;
-  score: number;
-};
+export * from './leaderboard-item.type';
