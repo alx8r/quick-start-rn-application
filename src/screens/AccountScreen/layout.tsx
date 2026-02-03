@@ -14,7 +14,6 @@ const AccountLayout: FC<IProps> = ({ onLogoutPress }: IProps) => {
 
   return (
     <View style={styles.container}>
-      <View style={styles.innerContainer}>
         <View style={styles.buttonContainer}>
           <Button
             text={t('buttons.logout')}
@@ -23,7 +22,6 @@ const AccountLayout: FC<IProps> = ({ onLogoutPress }: IProps) => {
             onPress={onLogoutPress}
           />
         </View>
-      </View>
     </View>
   );
 };

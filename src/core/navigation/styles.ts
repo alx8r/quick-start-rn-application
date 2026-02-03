@@ -12,11 +12,12 @@ export const tabBarHeaderStyle: object = {
 
 export const tabBarStyle: object = {
   backgroundColor: globalStyles.colors.dark,
+  borderColor: globalStyles.colors.dark,
 };
 
 export const tabBarLabelStyle: object = {
-  color: globalStyles.colors.darkGray,
   fontSize: globalStyles.sizes.s,
+  fontFamily: globalStyles.fonts.sfProDisplayMedium,
 };
 
 export const tabBarLabelStyleFocused: object = {
@@ -35,4 +36,9 @@ export const tabHeaderTitleStyle: object = {
   fontSize: 34,
   fontWeight: '700',
   fontFamily: globalStyles.fonts.sfProDisplayBold,
+};
+
+export const contentStyle: object = {
+  flex: 1,
+  backgroundColor: globalStyles.colors.black,
 };

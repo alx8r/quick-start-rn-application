@@ -8,8 +8,8 @@ const styles = StyleSheet.create({
   innerContainer: {
     flex: 1,
     display: 'flex',
-    justifyContent: 'center',
     marginHorizontal: 46,
+    marginTop: '45%',
   },
 });
 

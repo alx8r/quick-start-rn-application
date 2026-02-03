@@ -2,7 +2,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React, { FC } from 'react';
 import { ScreenNames, ScreenTitles } from 'navigation/constants';
 import { renderTitle } from 'navigation/renders';
-import { stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
+import { contentStyle, stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
 import { PlayScreen } from 'screens';
 
 export type StackType = {
@@ -17,6 +17,7 @@ const HomeStack: FC = () => (
       name={ScreenNames.PlayScreen}
       component={PlayScreen}
       options={() => ({
+        contentStyle: contentStyle,
         title: ScreenTitles.PlayScreen,
         headerStyle: tabBarHeaderStyle,
         headerTitleAlign: 'left',

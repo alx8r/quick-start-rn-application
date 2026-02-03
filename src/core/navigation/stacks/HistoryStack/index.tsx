@@ -2,7 +2,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React, { FC } from 'react';
 import { ScreenNames, ScreenTitles } from 'navigation/constants';
 import { renderTitle } from 'navigation/renders';
-import { stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
+import { contentStyle, stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
 import { HistoryScreen } from 'screens';
 
 export type StackType = {
@@ -17,6 +17,7 @@ const HistoryStack: FC = () => (
       name={ScreenNames.HistoryScreen}
       component={HistoryScreen}
       options={() => ({
+        contentStyle: contentStyle,
         title: ScreenTitles.HistoryScreen,
         headerStyle: tabBarHeaderStyle,
         headerTitleAlign: 'left',

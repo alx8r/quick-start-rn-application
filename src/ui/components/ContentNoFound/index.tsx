@@ -11,7 +11,7 @@ interface IProps {
 const ContentNoFound: FC<IProps> = ({ text }: IProps) => {
   return (
     <View style={styles.container}>
-      <FightIcon height={56} width={56} fill={globalsStyles.colors.darkGray} />
+      <FightIcon height={56} width={56} fill={globalsStyles.colors.gray} />
       <Text style={styles.text}>{text}</Text>
     </View>
   );

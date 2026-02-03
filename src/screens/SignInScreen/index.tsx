@@ -4,14 +4,14 @@ import { signInValiadtionSchema } from 'common/schemas';
 import { useAppSelector, useAppDispatch } from 'store';
 import { errorHandler } from 'store/common/error';
 import { globalSlice } from 'store/global';
-import { UpdateUserGlobalStateDto } from 'store/global/dtos';
+import { SetupAlertGlobalStateDto, UpdateUserGlobalStateDto } from 'store/global/dtos';
 import SignInLayout from './layout';
 import { SignInRequestDto } from './store/dtos';
 import { signInService } from './store/services';
 
 const SignInScreen: React.FC = () => {
   const dispatch = useAppDispatch();
-  const { updateUserGlobalState } = globalSlice.actions;
+  const { updateUserGlobalState, setupAlertGlobalState } = globalSlice.actions;
 
   const { isLoading } = useAppSelector((state) => state.signInReducer);
 
@@ -41,7 +41,9 @@ const SignInScreen: React.FC = () => {
     if (error) {
       const validError = errorHandler(error);
 
-      console.error(validError);
+      const globalAlertStateData = new SetupAlertGlobalStateDto(true, validError.message.message);
+
+      dispatch(setupAlertGlobalState(globalAlertStateData.toSerializable()));
     }
   };
 

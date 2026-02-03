@@ -13,9 +13,9 @@ const styles = StyleSheet.create({
   },
   text: {
     fontSize: globalStyles.sizes.xxl,
-    fontFamily: globalStyles.fonts.sfProDisplayBlack,
+    fontFamily: globalStyles.fonts.sfProDisplayMedium,
     color: globalStyles.colors.white,
-    fontWeight: 600,
+    fontWeight: 500,
   },
   filled: {
     backgroundColor: globalStyles.colors.blue,

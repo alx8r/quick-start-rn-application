@@ -6,9 +6,7 @@ import styles from './styles';
 const HistoryLayout: FC = () => {
   return (
     <View style={styles.container}>
-      <View style={styles.contentNoFound}>
-        <ContentNoFound text="No History" />
-      </View>
+      <ContentNoFound text="No History" />
     </View>
   );
 };

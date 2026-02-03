@@ -2,7 +2,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React, { FC } from 'react';
 import { ScreenNames, ScreenTitles } from 'navigation/constants';
 import { renderTitle } from 'navigation/renders';
-import { stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
+import { contentStyle, stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
 import { LeaderboardScreen } from 'screens';
 
 export type StackType = {
@@ -17,6 +17,7 @@ const LeaderboardStack: FC = () => (
       name={ScreenNames.LeaderboardScreen}
       component={LeaderboardScreen}
       options={() => ({
+        contentStyle: contentStyle,
         title: ScreenTitles.LeaderboardScreen,
         headerStyle: tabBarHeaderStyle,
         headerTitleAlign: 'left',

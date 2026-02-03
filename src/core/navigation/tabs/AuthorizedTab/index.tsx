@@ -14,7 +14,12 @@ import {
   LeaderboardStack,
   LeaderboardStackType,
 } from 'navigation/stacks';
-import { tabBarHeaderStyle, tabBarItemStyle } from 'navigation/styles';
+import {
+  tabBarHeaderStyle,
+  tabBarItemStyle,
+  tabBarLabelStyle,
+  tabBarStyle,
+} from 'navigation/styles';
 import globalsStyles from 'styles/globals';
 export type TabType = {
   PlayTab: NavigatorScreenParams<PlayStackType>;
@@ -25,10 +30,16 @@ export type TabType = {
 
 const Tab = createBottomTabNavigator<TabType>();
 
+const defaultTabbarOptions = {
+  tabBarInactiveTintColor: globalsStyles.colors.darkGray,
+  tabBarActiveTintColor: globalsStyles.colors.white,
+  tabBarLabelStyle: tabBarLabelStyle,
+};
+
 const AuthorizedTab: FC = () => (
   <Tab.Navigator
     screenOptions={({ route }) => ({
-      tabBarStyle: tabBarHeaderStyle,
+      tabBarStyle: tabBarStyle,
       headerShown: false,
       headerStyle: tabBarHeaderStyle,
       tabBarShowLabel: true,
@@ -41,36 +52,32 @@ const AuthorizedTab: FC = () => (
       name={TabNames.PlayTab}
       component={PlayStack}
       options={{
+        ...defaultTabbarOptions,
         tabBarLabel: ScreenTitles.PlayScreen,
-        tabBarInactiveTintColor: globalsStyles.colors.darkGray,
-        tabBarActiveTintColor: globalsStyles.colors.white,
       }}
     />
     <Tab.Screen
       name={TabNames.HistoryTab}
       component={HistoryStack}
       options={{
+        ...defaultTabbarOptions,
         tabBarLabel: ScreenTitles.HistoryScreen,
-        tabBarInactiveTintColor: globalsStyles.colors.darkGray,
-        tabBarActiveTintColor: globalsStyles.colors.white,
       }}
     />
     <Tab.Screen
       name={TabNames.LeaderboardTab}
       component={LeaderboardStack}
       options={{
+        ...defaultTabbarOptions,
         tabBarLabel: ScreenTitles.LeaderboardScreen,
-        tabBarInactiveTintColor: globalsStyles.colors.darkGray,
-        tabBarActiveTintColor: globalsStyles.colors.white,
       }}
     />
     <Tab.Screen
       name={TabNames.AccountTab}
       component={AccountStack}
       options={{
+        ...defaultTabbarOptions,
         tabBarLabel: ScreenTitles.AccountScreen,
-        tabBarInactiveTintColor: globalsStyles.colors.darkGray,
-        tabBarActiveTintColor: globalsStyles.colors.white,
       }}
     />
   </Tab.Navigator>

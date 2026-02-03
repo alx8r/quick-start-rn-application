@@ -8,6 +8,8 @@ enum FontsEnum {
   sfProDisplayBlack = 'SF-Pro-Display-Black',
   sfProDisplayBold = 'SF-Pro-Display-Bold',
   sfProDisplayRegular = 'SF-Pro-Display-Regular',
+  sfProDisplayMedium = 'SF-Pro-Display-Medium',
+  sfProDisplaySemiBold = 'SF-Pro-Display-Semibold',
 }
 
 export enum SizesEnum {

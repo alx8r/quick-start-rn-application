@@ -36,10 +36,13 @@ const styles = StyleSheet.create({
     color: globalsStyles.colors.white,
   },
   blackText: {
-    fontFamily: globalsStyles.fonts.sfProDisplayBlack,
+    fontFamily: globalsStyles.fonts.sfProDisplaySemiBold,
     fontSize: globalsStyles.sizes.l,
     fontWeight: 600,
     color: globalsStyles.colors.white,
+  },
+  currentAccount: {
+    color: globalsStyles.colors.blue,
   },
 });
 
