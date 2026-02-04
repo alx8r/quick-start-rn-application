@@ -1,8 +1,8 @@
 import { Picker } from '@react-native-picker/picker';
 import React, { FC } from 'react';
-import { View } from 'react-native';
-import globalsStyles from 'styles/globals';
-import styles from './styles';
+import { useColorScheme, View } from 'react-native';
+import globalStyles, { getColorSchemeType } from 'styles/globals';
+import getStyles from './styles';
 
 interface IProps {
   selectedValue: string | number | object;
@@ -11,12 +11,16 @@ interface IProps {
 }
 
 const SelectInput: FC<IProps> = ({ selectedValue, items, onSelect }: IProps) => {
+  const colorScheme = useColorScheme();
+  const ColorSchemeType = getColorSchemeType(colorScheme);
+  const styles = getStyles(ColorSchemeType);
+
   return (
     <View style={styles.container}>
       <Picker
         style={styles.piker}
         itemStyle={styles.item}
-        dropdownIconColor={globalsStyles.colors.white}
+        dropdownIconColor={globalStyles(ColorSchemeType).colors.primaryText}
         selectedValue={selectedValue}
         onValueChange={onSelect}
       >

@@ -1,26 +1,30 @@
 import { StyleSheet } from 'react-native';
-import globalStyles from 'styles/globals';
+import getGlobalStyles, { ColorSchemeType } from 'styles/globals';
 
-const styles = StyleSheet.create({
-  container: {
-    marginHorizontal: 32,
-    marginBottom: 32,
-    justifyContent: 'flex-end',
-  },
-  innerContainer: {},
-  body: {
-    width: '100%',
-    backgroundColor: globalStyles.colors.dark,
-    padding: 12,
-    borderRadius: 28,
-    borderWidth: 1,
-    borderColor: globalStyles.colors.darkSea,
-  },
-  text: {
-    fontSize: globalStyles.sizes.l,
-    fontFamily: globalStyles.fonts.sfProDisplayRegular,
-    color: globalStyles.colors.white,
-  },
-});
+const getStyles = (schemeType: ColorSchemeType) => {
+  const globalStyles = getGlobalStyles(schemeType);
 
-export default styles;
+  return StyleSheet.create({
+    container: {
+      marginHorizontal: 32,
+      marginBottom: 32,
+      justifyContent: 'flex-end',
+    },
+    innerContainer: {},
+    body: {
+      width: '100%',
+      backgroundColor: globalStyles.colors.primaryBackground,
+      padding: 12,
+      borderRadius: 28,
+      borderWidth: 1,
+      borderColor: globalStyles.colors.secondaryBackground,
+    },
+    text: {
+      fontSize: globalStyles.sizes.l,
+      fontFamily: globalStyles.fonts.sfProDisplayRegular,
+      color: globalStyles.colors.primaryText,
+    },
+  });
+};
+
+export default getStyles;

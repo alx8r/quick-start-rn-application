@@ -1,7 +1,8 @@
 import { FC } from 'react';
-import { Text, View } from 'react-native';
+import { Text, useColorScheme, View } from 'react-native';
 import Modal from 'react-native-modal';
-import styles from './styles';
+import { getColorSchemeType } from 'styles/globals';
+import getStyles from './styles';
 
 interface IProps {
   visible: boolean;
@@ -9,21 +10,27 @@ interface IProps {
   onSwipeComplete: () => void;
 }
 
-const ErrorPopUp: FC<IProps> = ({ visible, message, onSwipeComplete }: IProps) => (
-  <Modal
-    style={styles.container}
-    isVisible={visible}
-    swipeDirection={['right', 'left']}
-    onSwipeComplete={onSwipeComplete}
-    hasBackdrop={false}
-    coverScreen={false}
-  >
-    <View style={styles.innerContainer}>
-      <View style={styles.body}>
-        <Text style={styles.text}>{message}</Text>
+const ErrorPopUp: FC<IProps> = ({ visible, message, onSwipeComplete }: IProps) => {
+  const colorScheme = useColorScheme();
+  const ColorSchemeType = getColorSchemeType(colorScheme);
+  const styles = getStyles(ColorSchemeType);
+
+  return (
+    <Modal
+      style={styles.container}
+      isVisible={visible}
+      swipeDirection={['right', 'left']}
+      onSwipeComplete={onSwipeComplete}
+      hasBackdrop={false}
+      coverScreen={false}
+    >
+      <View style={styles.innerContainer}>
+        <View style={styles.body}>
+          <Text style={styles.text}>{message}</Text>
+        </View>
       </View>
-    </View>
-  </Modal>
-);
+    </Modal>
+  );
+};
 
 export default ErrorPopUp;

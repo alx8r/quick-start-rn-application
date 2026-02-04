@@ -1,11 +1,11 @@
 import { TFunction } from 'i18next';
 import React, { FC } from 'react';
-import { View } from 'react-native';
+import { useColorScheme, View } from 'react-native';
 import LinearGradient from 'react-native-linear-gradient';
 import { SignInFormType } from 'common/form-types';
 import { SignInForm } from 'modules';
-import globalsStyles from 'styles/globals';
-import styles from './styles';
+import globalStyles, { getColorSchemeType } from 'styles/globals';
+import getStyles from './styles';
 
 interface IProps {
   isLoading: boolean;
@@ -20,14 +20,18 @@ const SignInLayout: FC<IProps> = ({
   signInFormValidationSchema,
   signInFormOnSubmit,
 }: IProps) => {
+  const colorScheme = useColorScheme();
+  const ColorSchemeType = getColorSchemeType(colorScheme);
+  const styles = getStyles();
+
   return (
     <LinearGradient
       useAngle={true}
       style={styles.container}
-      colors={globalsStyles.gradients.main.colors}
-      angle={globalsStyles.gradients.main.angle}
-      start={globalsStyles.gradients.main.start}
-      end={globalsStyles.gradients.main.end}
+      colors={globalStyles(ColorSchemeType).gradients.main.colors}
+      angle={globalStyles(ColorSchemeType).gradients.main.angle}
+      start={globalStyles(ColorSchemeType).gradients.main.start}
+      end={globalStyles(ColorSchemeType).gradients.main.end}
     >
       <View style={styles.innerContainer}>
         <SignInForm

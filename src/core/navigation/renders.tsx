@@ -2,26 +2,50 @@ import React from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
 import { FightIcon, ListIcon, TrophyIcon, UserIcon } from 'media';
 import { TabNames } from 'navigation/constants';
-import globalsStyles from 'styles/globals';
+import globalStyles, { ColorSchemeType } from 'styles/globals';
 import { stackHeaderTitleStyle } from './styles';
 
-const renderTabIcons = (name: TabNames, focused: boolean) => {
+const renderTabIcons = (name: TabNames, focused: boolean, ColorSchemeType: ColorSchemeType) => {
   switch (name) {
     case TabNames.PlayTab:
       return (
-        <FightIcon fill={focused ? globalsStyles.colors.white : globalsStyles.colors.darkGray} />
+        <FightIcon
+          fill={
+            focused
+              ? globalStyles(ColorSchemeType).colors.primaryTabBarIcon
+              : globalStyles(ColorSchemeType).colors.secondaryTabBarIcon
+          }
+        />
       );
     case TabNames.HistoryTab:
       return (
-        <ListIcon fill={focused ? globalsStyles.colors.white : globalsStyles.colors.darkGray} />
+        <ListIcon
+          fill={
+            focused
+              ? globalStyles(ColorSchemeType).colors.primaryTabBarIcon
+              : globalStyles(ColorSchemeType).colors.secondaryTabBarIcon
+          }
+        />
       );
     case TabNames.LeaderboardTab:
       return (
-        <TrophyIcon fill={focused ? globalsStyles.colors.white : globalsStyles.colors.darkGray} />
+        <TrophyIcon
+          fill={
+            focused
+              ? globalStyles(ColorSchemeType).colors.primaryTabBarIcon
+              : globalStyles(ColorSchemeType).colors.secondaryTabBarIcon
+          }
+        />
       );
     case TabNames.AccountTab:
       return (
-        <UserIcon fill={focused ? globalsStyles.colors.white : globalsStyles.colors.darkGray} />
+        <UserIcon
+          fill={
+            focused
+              ? globalStyles(ColorSchemeType).colors.primaryTabBarIcon
+              : globalStyles(ColorSchemeType).colors.secondaryTabBarIcon
+          }
+        />
       );
     default:
       return null;
@@ -29,9 +53,9 @@ const renderTabIcons = (name: TabNames, focused: boolean) => {
 };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const renderTitle = (props: any) => (
+const renderTitle = (props: any, ColorSchemeType: ColorSchemeType) => (
   <View style={{ flex: 1, flexDirection: 'row' }}>
-    <Text style={stackHeaderTitleStyle}>{props.children}</Text>
+    <Text style={stackHeaderTitleStyle(ColorSchemeType)}>{props.children}</Text>
   </View>
 );
 

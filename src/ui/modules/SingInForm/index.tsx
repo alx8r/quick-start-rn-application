@@ -2,12 +2,12 @@ import { Formik } from 'formik';
 import { TFunction } from 'i18next';
 import React, { FC } from 'react';
 import { useTranslation } from 'react-i18next';
-import { View } from 'react-native';
+import { useColorScheme, View } from 'react-native';
 import { SignInFormType } from 'common/form-types';
 import { Button, EmailInput, PasswordInput } from 'components';
 import { LogoIcon } from 'media';
-import globalsStyles, { ButtonTypeEnum } from 'styles/globals';
-import styles from './styles';
+import globalStyles, { ButtonTypeEnum, getColorSchemeType } from 'styles/globals';
+import getStyles from './styles';
 
 interface IProps {
   isLoading: boolean;
@@ -24,6 +24,10 @@ const SignInForm: FC<IProps> = ({
 }: IProps) => {
   const { t } = useTranslation();
 
+  const colorScheme = useColorScheme();
+  const ColorSchemeType = getColorSchemeType(colorScheme);
+  const styles = getStyles();
+
   return (
     <Formik
       validationSchema={() => validationSchema(t)}
@@ -33,7 +37,7 @@ const SignInForm: FC<IProps> = ({
       {({ values, errors, touched, isValid, handleChange, handleSubmit, handleBlur }) => (
         <>
           <View style={styles.logoContainer}>
-            <LogoIcon fill={globalsStyles.colors.white} />
+            <LogoIcon fill={globalStyles(ColorSchemeType).colors.primaryExpertGGIcon} />
           </View>
           <View style={styles.inputContainer}>
             <EmailInput

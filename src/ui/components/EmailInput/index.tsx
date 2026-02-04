@@ -1,7 +1,7 @@
 import React, { FC } from 'react';
-import { Text, TextInput, View } from 'react-native';
-import globalsStyles from 'styles/globals';
-import styles from './styles';
+import { Text, TextInput, useColorScheme, View } from 'react-native';
+import globalStyles, { getColorSchemeType } from 'styles/globals';
+import getStyles from './styles';
 
 interface IProps {
   value: string;
@@ -19,27 +19,33 @@ const EmailInput: FC<IProps> = ({
   placeholder,
   onChange,
   onBlur,
-}: IProps) => (
-  <>
-    <View style={styles.header}>
-      {error && touched && <Text style={styles.error}>{error}</Text>}
-    </View>
-    <View style={styles.inputContainer}>
-      <TextInput
-        style={styles.input}
-        value={value}
-        placeholder={placeholder}
-        placeholderTextColor={globalsStyles.colors.white}
-        keyboardType="email-address"
-        autoCapitalize="none"
-        autoCorrect={false}
-        autoComplete="email"
-        textContentType="emailAddress"
-        onChangeText={onChange}
-        onBlur={onBlur}
-      />
-    </View>
-  </>
-);
+}: IProps) => {
+  const colorScheme = useColorScheme();
+  const ColorSchemeType = getColorSchemeType(colorScheme);
+  const styles = getStyles(ColorSchemeType);
+
+  return (
+    <>
+      <View style={styles.header}>
+        {error && touched && <Text style={styles.error}>{error}</Text>}
+      </View>
+      <View style={styles.inputContainer}>
+        <TextInput
+          style={styles.input}
+          value={value}
+          placeholder={placeholder}
+          placeholderTextColor={globalStyles(ColorSchemeType).colors.primaryText}
+          keyboardType="email-address"
+          autoCapitalize="none"
+          autoCorrect={false}
+          autoComplete="email"
+          textContentType="emailAddress"
+          onChangeText={onChange}
+          onBlur={onBlur}
+        />
+      </View>
+    </>
+  );
+};
 
 export default EmailInput;

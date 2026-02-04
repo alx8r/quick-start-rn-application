@@ -1,7 +1,7 @@
 import React, { FC } from 'react';
-import { Text, TouchableOpacity } from 'react-native';
-import globalStyles, { ButtonTypeEnum } from 'styles/globals';
-import styles from './styles';
+import { Text, TouchableOpacity, useColorScheme } from 'react-native';
+import globalStyles, { ButtonTypeEnum, getColorSchemeType } from 'styles/globals';
+import getStyles from './styles';
 
 interface IProps {
   text: string;
@@ -10,19 +10,25 @@ interface IProps {
   onPress: () => void;
 }
 
-const Button: FC<IProps> = ({ text, disabled, type, onPress }: IProps) => (
-  <TouchableOpacity
-    style={[
-      styles.container,
-      type === ButtonTypeEnum.filled && styles.filled,
-      type === ButtonTypeEnum.outlined && styles.outlined,
-    ]}
-    activeOpacity={globalStyles.defaultOpacity}
-    onPress={onPress}
-    disabled={disabled}
-  >
-    <Text style={styles.text}>{text}</Text>
-  </TouchableOpacity>
-);
+const Button: FC<IProps> = ({ text, disabled, type, onPress }: IProps) => {
+  const colorScheme = useColorScheme();
+  const ColorSchemeType = getColorSchemeType(colorScheme);
+  const styles = getStyles(ColorSchemeType);
+
+  return (
+    <TouchableOpacity
+      style={[
+        styles.container,
+        type === ButtonTypeEnum.filled && styles.filled,
+        type === ButtonTypeEnum.outlined && styles.outlined,
+      ]}
+      activeOpacity={globalStyles(ColorSchemeType).defaultOpacity}
+      onPress={onPress}
+      disabled={disabled}
+    >
+      <Text style={styles.text}>{text}</Text>
+    </TouchableOpacity>
+  );
+};
 
 export default Button;
