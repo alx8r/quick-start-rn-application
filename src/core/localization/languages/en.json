@@ -20,6 +20,16 @@
     },
     "system": {
       "noInternetConnection": "Internet connection lost. Please check your network settings."
+    },
+    "tabs": {
+      "play": "Play",
+      "leaderboard": "Leaderboard",
+      "history": "History",
+      "account": "Account"
+    },
+    "other": {
+      "noMatches": "No matches",
+      "noHistory": "No history"
     }
   }
 }

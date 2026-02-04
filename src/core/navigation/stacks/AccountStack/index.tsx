@@ -1,7 +1,8 @@
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React, { FC } from 'react';
+import { useTranslation } from 'react-i18next';
 import { useColorScheme } from 'react-native';
-import { ScreenNames, ScreenTitles } from 'navigation/constants';
+import { screenTitles, ScreenTitlesEnum } from 'navigation/constants';
 import { renderTitle } from 'navigation/renders';
 import { contentStyle, stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
 import { AccountScreen } from 'screens';
@@ -17,14 +18,16 @@ const AccountStack: FC = () => {
   const colorScheme = useColorScheme();
   const ColorSchemeType = getColorSchemeType(colorScheme);
 
+  const { t } = useTranslation();
+
   return (
-    <Stack.Navigator initialRouteName={ScreenNames.AccountScreen}>
+    <Stack.Navigator initialRouteName={ScreenTitlesEnum.AccountScreen}>
       <Stack.Screen
-        name={ScreenNames.AccountScreen}
+        name={ScreenTitlesEnum.AccountScreen}
         component={AccountScreen}
         options={() => ({
           contentStyle: contentStyle(ColorSchemeType),
-          title: ScreenTitles.AccountScreen,
+          title: screenTitles(t).accountScreen,
           headerTitleAlign: 'left',
           headerStyle: tabBarHeaderStyle(ColorSchemeType),
           headerTitleStyle: stackHeaderTitleStyle(ColorSchemeType),

@@ -1,24 +1,23 @@
-export enum TabNames {
+import { TFunction } from 'i18next';
+
+export enum TabNamesEnum {
   PlayTab = 'PlayTab',
   AccountTab = 'AccountTab',
   HistoryTab = 'HistoryTab',
   LeaderboardTab = 'LeaderboardTab',
 }
 
-export enum ScreenNames {
+export enum ScreenTitlesEnum {
   SignInScreen = 'SignInScreen',
-  SignUpScreen = 'SignUpScreen',
-  ForgotPasswordScreen = 'ForgotPasswordScreen',
-
   PlayScreen = 'PlayScreen',
   AccountScreen = 'AccountScreen',
   HistoryScreen = 'HistoryScreen',
   LeaderboardScreen = 'LeaderboardScreen',
 }
 
-export enum ScreenTitles {
-  PlayScreen = 'Play',
-  AccountScreen = 'Account',
-  HistoryScreen = 'History',
-  LeaderboardScreen = 'Leaderboard',
-}
+export const screenTitles = (t: TFunction<'translation', undefined>) => ({
+  playScreen: t('tabs.play'),
+  accountScreen: t('tabs.account'),
+  historyScreen: t('tabs.history'),
+  leaderboardScreen: t('tabs.leaderboard'),
+});

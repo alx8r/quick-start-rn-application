@@ -1,7 +1,8 @@
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React, { FC } from 'react';
+import { useTranslation } from 'react-i18next';
 import { useColorScheme } from 'react-native';
-import { ScreenNames, ScreenTitles } from 'navigation/constants';
+import { screenTitles, ScreenTitlesEnum } from 'navigation/constants';
 import { renderTitle } from 'navigation/renders';
 import { contentStyle, stackHeaderTitleStyle, tabBarHeaderStyle } from 'navigation/styles';
 import { HistoryScreen } from 'screens';
@@ -17,14 +18,16 @@ const HistoryStack: FC = () => {
   const colorScheme = useColorScheme();
   const ColorSchemeType = getColorSchemeType(colorScheme);
 
+  const { t } = useTranslation();
+
   return (
-    <Stack.Navigator initialRouteName={ScreenNames.HistoryScreen}>
+    <Stack.Navigator initialRouteName={ScreenTitlesEnum.HistoryScreen}>
       <Stack.Screen
-        name={ScreenNames.HistoryScreen}
+        name={ScreenTitlesEnum.HistoryScreen}
         component={HistoryScreen}
         options={() => ({
           contentStyle: contentStyle(ColorSchemeType),
-          title: ScreenTitles.HistoryScreen,
+          title: screenTitles(t).historyScreen,
           headerStyle: tabBarHeaderStyle(ColorSchemeType),
           headerTitleAlign: 'left',
           headerTitleStyle: stackHeaderTitleStyle(ColorSchemeType),

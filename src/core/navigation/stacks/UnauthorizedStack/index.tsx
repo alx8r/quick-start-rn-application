@@ -1,6 +1,6 @@
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React, { FC } from 'react';
-import { ScreenNames } from 'navigation/constants';
+import { ScreenTitlesEnum } from 'navigation/constants';
 import { SignInScreen } from 'screens';
 
 export type StackType = {
@@ -12,9 +12,9 @@ export type StackType = {
 const Stack = createNativeStackNavigator<StackType>();
 
 const UnauthorizedStack: FC = () => (
-  <Stack.Navigator initialRouteName={ScreenNames.SignInScreen}>
+  <Stack.Navigator initialRouteName={ScreenTitlesEnum.SignInScreen}>
     <Stack.Screen
-      name={ScreenNames.SignInScreen}
+      name={ScreenTitlesEnum.SignInScreen}
       component={SignInScreen}
       options={{ headerShown: false }}
     />

@@ -1,13 +1,13 @@
 import React from 'react';
 import { Text, TouchableOpacity, View } from 'react-native';
 import { FightIcon, ListIcon, TrophyIcon, UserIcon } from 'media';
-import { TabNames } from 'navigation/constants';
+import { TabNamesEnum } from 'navigation/constants';
 import globalStyles, { ColorSchemeType } from 'styles/globals';
 import { stackHeaderTitleStyle } from './styles';
 
-const renderTabIcons = (name: TabNames, focused: boolean, ColorSchemeType: ColorSchemeType) => {
+const renderTabIcons = (name: TabNamesEnum, focused: boolean, ColorSchemeType: ColorSchemeType) => {
   switch (name) {
-    case TabNames.PlayTab:
+    case TabNamesEnum.PlayTab:
       return (
         <FightIcon
           fill={
@@ -17,7 +17,7 @@ const renderTabIcons = (name: TabNames, focused: boolean, ColorSchemeType: Color
           }
         />
       );
-    case TabNames.HistoryTab:
+    case TabNamesEnum.HistoryTab:
       return (
         <ListIcon
           fill={
@@ -27,7 +27,7 @@ const renderTabIcons = (name: TabNames, focused: boolean, ColorSchemeType: Color
           }
         />
       );
-    case TabNames.LeaderboardTab:
+    case TabNamesEnum.LeaderboardTab:
       return (
         <TrophyIcon
           fill={
@@ -37,7 +37,7 @@ const renderTabIcons = (name: TabNames, focused: boolean, ColorSchemeType: Color
           }
         />
       );
-    case TabNames.AccountTab:
+    case TabNamesEnum.AccountTab:
       return (
         <UserIcon
           fill={

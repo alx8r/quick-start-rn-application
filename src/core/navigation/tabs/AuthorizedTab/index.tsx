@@ -2,8 +2,9 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { NavigatorScreenParams } from '@react-navigation/native';
 import React, { FC } from 'react';
 
+import { useTranslation } from 'react-i18next';
 import { useColorScheme } from 'react-native';
-import { ScreenTitles, TabNames } from 'navigation/constants';
+import { screenTitles, TabNamesEnum } from 'navigation/constants';
 import { renderTabButton, renderTabIcons } from 'navigation/renders';
 import {
   AccountStack,
@@ -42,6 +43,8 @@ const AuthorizedTab: FC = () => {
   const colorScheme = useColorScheme();
   const ColorSchemeType = getColorSchemeType(colorScheme);
 
+  const { t } = useTranslation();
+
   return (
     <Tab.Navigator
       screenOptions={({ route }) => ({
@@ -51,40 +54,40 @@ const AuthorizedTab: FC = () => {
         tabBarShowLabel: true,
         tabBarItemStyle: tabBarItemStyle,
         tabBarIcon: ({ focused }) =>
-          renderTabIcons(route.name as TabNames, focused, ColorSchemeType),
+          renderTabIcons(route.name as TabNamesEnum, focused, ColorSchemeType),
         tabBarButton: (props) => renderTabButton(props),
       })}
     >
       <Tab.Screen
-        name={TabNames.PlayTab}
+        name={TabNamesEnum.PlayTab}
         component={PlayStack}
         options={{
           ...defaultTabbarOptions(ColorSchemeType),
-          tabBarLabel: ScreenTitles.PlayScreen,
+          tabBarLabel: screenTitles(t).playScreen,
         }}
       />
       <Tab.Screen
-        name={TabNames.HistoryTab}
+        name={TabNamesEnum.HistoryTab}
         component={HistoryStack}
         options={{
           ...defaultTabbarOptions(ColorSchemeType),
-          tabBarLabel: ScreenTitles.HistoryScreen,
+          tabBarLabel: screenTitles(t).historyScreen,
         }}
       />
       <Tab.Screen
-        name={TabNames.LeaderboardTab}
+        name={TabNamesEnum.LeaderboardTab}
         component={LeaderboardStack}
         options={{
           ...defaultTabbarOptions(ColorSchemeType),
-          tabBarLabel: ScreenTitles.LeaderboardScreen,
+          tabBarLabel: screenTitles(t).leaderboardScreen,
         }}
       />
       <Tab.Screen
-        name={TabNames.AccountTab}
+        name={TabNamesEnum.AccountTab}
         component={AccountStack}
         options={{
           ...defaultTabbarOptions(ColorSchemeType),
-          tabBarLabel: ScreenTitles.AccountScreen,
+          tabBarLabel: screenTitles(t).accountScreen,
         }}
       />
     </Tab.Navigator>

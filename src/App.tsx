@@ -27,7 +27,7 @@ const AppContent = () => {
 
   const { setupAlertGlobalState } = globalSlice.actions;
 
-   const { t } = useTranslation();
+  const { t } = useTranslation();
   const { isConnected } = useNetInfo();
 
   useEffect(() => {
