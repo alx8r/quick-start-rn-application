@@ -17,6 +17,9 @@
     "colorSchemes": {
       "light": "Light",
       "dark": "Dark"
+    },
+    "system": {
+      "noInternetConnection": "Internet connection lost. Please check your network settings."
     }
   }
 }
