@@ -13,6 +13,10 @@
       "requiredEmail": "Email is required",
       "invaliePassword": "Password is invalid",
       "requiredPassword": "Password is required"
+    },
+    "colorSchemes": {
+      "light": "Light",
+      "dark": "Dark"
     }
   }
 }

@@ -13,6 +13,10 @@
       "requiredEmail": "البريد الإلكتروني مطلوب",
       "invaliePassword": "كلمة المرور غير صحيحة",
       "requiredPassword": "كلمة المرور مطلوبة"
+    },
+    "colorSchemes": {
+      "light": "فاتح",
+      "dark": "داكن"
     }
   }
 }

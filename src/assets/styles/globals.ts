@@ -1,4 +1,5 @@
 /* eslint-disable @typescript-eslint/no-duplicate-enum-values */
+import { TFunction } from 'i18next';
 import { ColorSchemeName, Dimensions } from 'react-native';
 export const screenDimensions = Dimensions.get('screen');
 export const swipePuzzleBoardWidth = Math.round(
@@ -104,6 +105,21 @@ export enum ColorSchemeTypeEnum {
   dark = 'dark',
   light = 'light',
 }
+
+export type ColorSchemeItemType = {
+  label: string;
+  value: ColorSchemeTypeEnum;
+};
+
+export const getColorSchemes = (t: TFunction<'translation', undefined>): ColorSchemeItemType[] => {
+  return [
+    {
+      label: t('colorSchemes.dark'),
+      value: ColorSchemeTypeEnum.dark,
+    },
+    { label: t('colorSchemes.light'), value: ColorSchemeTypeEnum.light },
+  ];
+};
 
 export enum ButtonTypeEnum {
   filled = 'filled',

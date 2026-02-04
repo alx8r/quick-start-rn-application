@@ -1,3 +1,5 @@
+import { ColorSchemeTypeEnum } from 'styles/globals';
+
 export interface IState {
   user?: {
     id: number;
@@ -7,6 +9,7 @@ export interface IState {
   };
   settings: {
     language: string;
+    colorTheme: ColorSchemeTypeEnum;
   };
   alert: {
     visible: boolean;

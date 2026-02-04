@@ -13,6 +13,10 @@
       "requiredEmail": "Введите Email",
       "invaliePassword": "Некорректный пароль",
       "requiredPassword": "Введите пароль"
+    },
+    "colorSchemes": {
+      "light": "Светлая",
+      "dark": "Темная"
     }
   }
 }
