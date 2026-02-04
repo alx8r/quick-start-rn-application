@@ -5,6 +5,9 @@ export interface IState {
     accessToken: string;
     refreshToken: string;
   };
+  settings: {
+    language: string;
+  };
   alert: {
     visible: boolean;
     message: string | undefined;

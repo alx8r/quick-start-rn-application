@@ -1,0 +1,18 @@
+{
+  "translation": {
+    "buttons": {
+      "login": "تسجيل الدخول",
+      "logout": "تسجيل الخروج"
+    },
+    "inputs": {
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور"
+    },
+    "validations": {
+      "invalidEmail": "البريد الإلكتروني غير صحيح",
+      "requiredEmail": "البريد الإلكتروني مطلوب",
+      "invaliePassword": "كلمة المرور غير صحيحة",
+      "requiredPassword": "كلمة المرور مطلوبة"
+    }
+  }
+}

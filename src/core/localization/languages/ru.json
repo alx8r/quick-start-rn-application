@@ -1,18 +1,18 @@
 {
   "translation": {
     "buttons": {
-      "login": "Login",
-      "logout": "Logout"
+      "login": "Войти",
+      "logout": "Выйти"
     },
     "inputs": {
       "email": "Email",
-      "password": "Password"
+      "password": "Пароль"
     },
     "validations": {
-      "invalidEmail": "Email is invalid",
-      "requiredEmail": "Email is required",
-      "invaliePassword": "Password is invalid",
-      "requiredPassword": "Password is required"
+      "invalidEmail": "Некорректный Email",
+      "requiredEmail": "Введите Email",
+      "invaliePassword": "Некорректный пароль",
+      "requiredPassword": "Введите пароль"
     }
   }
 }

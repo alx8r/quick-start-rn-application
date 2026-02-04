@@ -12,9 +12,9 @@ interface IProps {
 const LeaderboardLayout: React.FC<IProps> = ({ leaderboardItems, isLoading }: IProps) => {
   return (
     <View style={styles.container}>
-        <View style={styles.leaderboardTableContainer}>
-          {isLoading ? <Text>...loading</Text> : <LeaderboardTable items={leaderboardItems} />}
-        </View>
+      <View style={styles.leaderboardTableContainer}>
+        {isLoading ? <Text>...loading</Text> : <LeaderboardTable items={leaderboardItems} />}
+      </View>
     </View>
   );
 };

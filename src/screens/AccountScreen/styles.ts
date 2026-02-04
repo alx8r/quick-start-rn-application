@@ -3,11 +3,14 @@ import { StyleSheet } from 'react-native';
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    flexDirection: 'column-reverse',
+    justifyContent: 'flex-end',
+    marginHorizontal: 46,
+  },
+  selectContainer: {
+    marginBottom: 12,
   },
   buttonContainer: {
-    marginHorizontal: 46,
-    marginVertical: 32,
+    marginBottom: 32,
   },
 });
 

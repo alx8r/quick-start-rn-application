@@ -3,5 +3,6 @@ import ContentNoFound from './ContentNoFound';
 import EmailInput from './EmailInput';
 import LeaderboardCard from './LeaderboardCard';
 import PasswordInput from './PasswordInput';
+import SelectInput from './SelectInput';
 
-export { ContentNoFound, Button, LeaderboardCard, EmailInput, PasswordInput };
+export { ContentNoFound, Button, LeaderboardCard, EmailInput, PasswordInput, SelectInput };

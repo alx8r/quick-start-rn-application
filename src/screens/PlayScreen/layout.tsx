@@ -6,7 +6,7 @@ import styles from './styles';
 const PlayLayout: FC = () => {
   return (
     <View style={styles.container}>
-        <ContentNoFound text="No Matches" />
+      <ContentNoFound text="No Matches" />
     </View>
   );
 };
