@@ -7,16 +7,18 @@ interface IProps {
   text: string;
   disabled: boolean;
   type: ButtonTypeEnum;
+  testID?: string;
   onPress: () => void;
 }
 
-const Button: FC<IProps> = ({ text, disabled, type, onPress }: IProps) => {
+const Button: FC<IProps> = ({ text, disabled, type, testID, onPress }: IProps) => {
   const colorScheme = useColorScheme();
   const ColorSchemeType = getColorSchemeType(colorScheme);
   const styles = getStyles(ColorSchemeType);
 
   return (
     <TouchableOpacity
+      testID={testID}
       style={[
         styles.container,
         type === ButtonTypeEnum.filled && styles.filled,

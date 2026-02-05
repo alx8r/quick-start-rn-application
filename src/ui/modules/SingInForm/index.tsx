@@ -45,6 +45,7 @@ const SignInForm: FC<IProps> = ({
               value={values.email}
               error={errors.email}
               touched={touched.email}
+              testID="sign-in-email"
               onChange={handleChange('email')}
               onBlur={handleBlur('email')}
             />
@@ -55,6 +56,7 @@ const SignInForm: FC<IProps> = ({
               error={errors.password}
               value={values.password}
               touched={touched.password}
+              testID="sign-in-password"
               onChange={handleChange('password')}
               onBlur={handleBlur('password')}
             />
@@ -64,6 +66,7 @@ const SignInForm: FC<IProps> = ({
               onPress={() => handleSubmit()}
               disabled={!isValid || isLoading}
               text={t('buttons.login')}
+              testID="sign-in-submit"
               type={ButtonTypeEnum.filled}
             />
           </View>

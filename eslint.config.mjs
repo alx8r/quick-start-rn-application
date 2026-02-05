@@ -6,6 +6,7 @@ import pluginReact from 'eslint-plugin-react';
 import eslintReactNative from 'eslint-plugin-react-native';
 import eslintReactHooks from 'eslint-plugin-react-hooks';
 import eslintReactRefresh from 'eslint-plugin-react-refresh';
+import eslintTestingLibrary from 'eslint-plugin-testing-library';
 import eslintMaxParamsNoConstructor from 'eslint-plugin-max-params-no-constructor';
 import importPlugin from 'eslint-plugin-import';
 import unusedImports from 'eslint-plugin-unused-imports';
@@ -19,6 +20,7 @@ export default defineConfig([
     languageOptions: {
       globals: {
         ...globals.node,
+        ...globals.jest,
       },
       parserOptions: {
         ecmaVersion: 'latest',
@@ -91,6 +93,17 @@ export default defineConfig([
         },
       ],
       'unused-imports/no-unused-imports': 'error',
+    },
+  },
+  {
+    files: ['**/__tests__/**/*.[jt]s?(x)', '**/?(*.)+(spec|test).[jt]s?(x)'],
+    plugins: {
+      'testing-library': eslintTestingLibrary,
+    },
+    rules: {
+      ...eslintTestingLibrary.configs.react.rules,
+      'testing-library/await-async-queries': 'error',
+      'testing-library/no-node-access': 'error',
     },
   },
 ]);

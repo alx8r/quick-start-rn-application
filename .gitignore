@@ -66,6 +66,9 @@ yarn-error.log
 # testing
 /coverage
 
+# Ignore Jest snapshot folders
+**/__snapshots__/
+
 # Yarn
 .yarn/*
 !.yarn/patches

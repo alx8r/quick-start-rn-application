@@ -1,4 +1,5 @@
 import { useNetInfo } from '@react-native-community/netinfo';
+import i18next from 'i18next';
 import React, { JSX, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Appearance } from 'react-native';
@@ -31,8 +32,9 @@ const AppContent = () => {
   const { isConnected } = useNetInfo();
 
   useEffect(() => {
+    i18next.changeLanguage(settings.language);
     Appearance.setColorScheme(settings.colorTheme as ColorSchemeTypeEnum);
-  }, [settings.colorTheme]);
+  }, [settings]);
 
   useEffect(() => {
     if (!isConnected && isConnected !== null) {

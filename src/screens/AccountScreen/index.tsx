@@ -34,7 +34,7 @@ const AccountScreen: React.FC = () => {
     if (!settings) {
       dispatch(resetSettingsGlobalState());
     }
-  }, []);
+  }, [settings]);
 
   return (
     <AccountLayout

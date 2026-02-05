@@ -8,6 +8,7 @@ interface IProps {
   error: string | undefined;
   touched: boolean | undefined;
   placeholder: string;
+  testID?: string;
   onChange: (value: string) => void;
   onBlur: (value: unknown) => void;
 }
@@ -17,6 +18,7 @@ const EmailInput: FC<IProps> = ({
   error,
   touched,
   placeholder,
+  testID,
   onChange,
   onBlur,
 }: IProps) => {
@@ -34,6 +36,7 @@ const EmailInput: FC<IProps> = ({
           style={styles.input}
           value={value}
           placeholder={placeholder}
+          testID={testID}
           placeholderTextColor={globalStyles(ColorSchemeType).colors.primaryText}
           keyboardType="email-address"
           autoCapitalize="none"
