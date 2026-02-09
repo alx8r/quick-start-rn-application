@@ -1,8 +1,9 @@
 import { TFunction } from 'i18next';
 import React, { FC } from 'react';
-import { useColorScheme, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, ScrollView, useColorScheme, View } from 'react-native';
 import LinearGradient from 'react-native-linear-gradient';
 import { SignInFormType } from 'common/form-types';
+import { Loader } from 'components';
 import { SignInForm } from 'modules';
 import globalStyles, { getColorSchemeType } from 'styles/globals';
 import getStyles from './styles';
@@ -33,14 +34,23 @@ const SignInLayout: FC<IProps> = ({
       start={globalStyles(ColorSchemeType).gradients.main.start}
       end={globalStyles(ColorSchemeType).gradients.main.end}
     >
-      <View style={styles.innerContainer}>
-        <SignInForm
-          isLoading={isLoading}
-          initialValues={signInFormInitValues}
-          validationSchema={signInFormValidationSchema}
-          onSubmit={signInFormOnSubmit}
-        />
-      </View>
+      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : 'height'}>
+        <ScrollView>
+          <View style={styles.innerContainer}>
+            <SignInForm
+              isLoading={isLoading}
+              initialValues={signInFormInitValues}
+              validationSchema={signInFormValidationSchema}
+              onSubmit={signInFormOnSubmit}
+            />
+            {isLoading && (
+              <View style={styles.loader}>
+                <Loader />
+              </View>
+            )}
+          </View>
+        </ScrollView>
+      </KeyboardAvoidingView>
     </LinearGradient>
   );
 };

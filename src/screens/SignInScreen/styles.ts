@@ -11,6 +11,11 @@ const getStyles = () => {
       marginHorizontal: 46,
       marginTop: '45%',
     },
+    loader: {
+      display: 'flex',
+      justifyContent: 'center',
+      alignItems: 'center',
+    },
   });
 };
 

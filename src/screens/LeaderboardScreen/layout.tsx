@@ -1,6 +1,7 @@
 import React from 'react';
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 import { LeaderboardItemType } from 'common/types';
+import { Loader } from 'components';
 import { LeaderboardTable } from 'modules';
 import styles from './styles';
 
@@ -13,7 +14,13 @@ const LeaderboardLayout: React.FC<IProps> = ({ leaderboardItems, isLoading }: IP
   return (
     <View style={styles.container}>
       <View style={styles.leaderboardTableContainer}>
-        {isLoading ? <Text>...loading</Text> : <LeaderboardTable items={leaderboardItems} />}
+        {isLoading ? (
+          <View style={styles.loader}>
+            <Loader />
+          </View>
+        ) : (
+          <LeaderboardTable items={leaderboardItems} />
+        )}
       </View>
     </View>
   );

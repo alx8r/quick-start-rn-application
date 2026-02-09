@@ -7,6 +7,11 @@ const styles = StyleSheet.create({
   leaderboardTableContainer: {
     marginTop: 29,
   },
+  loader: {
+    display: 'flex',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
 });
 
 export default styles;
